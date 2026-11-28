@@ -1,0 +1,8 @@
+{
+  "name": "Remix SNAKE CLASSIC – RETRO ARCADE",
+  "description": "Authentic retro monochrome green LCD handheld Snake game with 12 playable maps, 4 difficulty levels, synthesized 8-bit audio, touch D-pad, and keyboard controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
